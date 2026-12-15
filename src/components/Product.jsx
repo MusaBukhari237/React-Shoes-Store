@@ -7,7 +7,7 @@ function Product() {
   return (
     <div>
 
-      <h1 class="titlebar">Products</h1>
+      <h1 className="titlebar">Products</h1>
 
       {/* Products Loop */}
       <div className="Product-Container">
@@ -15,15 +15,15 @@ function Product() {
           let Product = Products[keyName];
           return (
             <div  className="Product">
-            <Link key={keyName} id={ind} to={`/Product/${keyName}`}>
-              <div class="box-title">
-              <h2 class="product-title">{Product.name}</h2>
+            <Link key={keyName} id={ind} to={`/product/${keyName}`}>
+              <div className="box-title">
+              <h2 className="product-title">{Product.name}</h2>
               </div>
-              <div class="box-img">
-              <img class="product-img" src={Product.img} alt="lamp"  />
+              <div className="box-img">
+              <img className="product-img" src={Product.img} alt="lamp"  />
               </div>
-              <div class="box-price">
-              <h4 class="product-price"><b class="product-b-price" >Price : </b>{Product.price}</h4>
+              <div className="box-price">
+              <h4 className="product-price"><b className="product-b-price" >Price : </b>{Product.price}</h4>
               </div>
             </Link>
             </div>

@@ -3,7 +3,7 @@ import React from "react";
 function About() {
   return (
     <div>
-      <h1 class="titlebar">About Us</h1>
+      <h1 className="titlebar">About Us</h1>
     </div>
   );
 };
